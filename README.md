@@ -7,7 +7,7 @@ sudo apt-get install -y llvm-21 llvm-21-dev llvm-21-tools clang-21
 ```
 It will install everything in `/usr/lib/llvm-21`
 
-``
+```
 #This is to build the plugin ./libHelloWorld.so 
 export LLVM_DIR=/usr/lib/llvm-21
 cmake -DLT_LLVM_INSTALL_DIR=$LLVM_DIR /home/paulasopenacoello/Desktop/msc/thesis/waspllvm/src
